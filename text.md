@@ -2,6 +2,6 @@
 "hello-guys"
 "echo echo"-edit in newone
 solution:
-'''python
+```python
     print("hello wold")
-'''python
+```python
